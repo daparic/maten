@@ -130,6 +130,10 @@ int main(int argc, char* argv[]) {
     auto end = std::chrono::high_resolution_clock::now();
     double ms = std::chrono::duration<double, std::milli>(end - start).count();
 
+    // End the progress dots line if it didn't end with a newline already
+    if (stats.dots_printed && stats.dot_count % 64 != 0)
+        std::fputc('\n', stderr);
+
     if (result.found) {
         std::printf("Mate in %d found!\n", result.mate_in);
 
@@ -163,6 +167,9 @@ int main(int argc, char* argv[]) {
     } else {
         std::printf("No mate in %d found.\n", max_depth);
     }
+
+    // Always print total positions examined
+    std::printf("Positions examined: %llu\n", (unsigned long long)stats.nodes);
 
     if (verbose) {
         std::fprintf(stderr, "Time: %.1f ms\n", ms);

@@ -51,8 +51,11 @@ struct SolveResult {
 struct SearchStats {
     uint64_t nodes;
     uint64_t tt_hits;
+    uint64_t next_dot;     // node count threshold for next progress dot
+    int      dot_count;    // dots printed on current line
+    bool     dots_printed; // whether any dots were printed
 
-    void reset() { nodes = 0; tt_hits = 0; }
+    void reset() { nodes = 0; tt_hits = 0; next_dot = 100000; dot_count = 0; dots_printed = false; }
 };
 
 // Main solver interface

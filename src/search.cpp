@@ -96,6 +96,15 @@ struct PVTable {
 static int alpha_beta(Position& pos, int depth, int alpha, int beta, int ply,
                       TranspositionTable& tt, SearchStats& stats, PVTable& pvt) {
     stats.nodes++;
+    if (stats.nodes >= stats.next_dot) {
+        std::fputc('.', stderr);
+        stats.dot_count++;
+        if (stats.dot_count % 64 == 0)
+            std::fputc('\n', stderr);
+        std::fflush(stderr);
+        stats.next_dot += 100000;
+        stats.dots_printed = true;
+    }
     pvt.init(ply);
 
     // Generate legal moves to check for checkmate/stalemate
