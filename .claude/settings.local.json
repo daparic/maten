@@ -10,7 +10,8 @@
       "Bash(./maten.exe:*)",
       "WebFetch(domain:www.apronus.com)",
       "WebFetch(domain:lichess.org)",
-      "Bash(git init)"
+      "Bash(git init)",
+      "Bash(git rm:*)"
     ]
   }
 }
