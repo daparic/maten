@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/maten.dir/src/main.cpp.o CMakeFiles/maten.dir/src/bitboard.cpp.o CMakeFiles/maten.dir/src/position.cpp.o CMakeFiles/maten.dir/src/movegen.cpp.o CMakeFiles/maten.dir/src/search.cpp.o CMakeFiles/maten.dir/src/notation.cpp.o CMakeFiles/maten.dir/src/database.cpp.o -o maten  /usr/lib/x86_64-linux-gnu/libsqlite3.so 
