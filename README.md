@@ -25,6 +25,7 @@ maten [options] <FEN>
   -n <depth>   Maximum mate depth to search (1-6, default: 6)
   -t <mb>      Transposition table size in MB (default: 64)
   -v           Verbose output (search statistics)
+  -db <file>   Output solution variations to SQLite database
   --perft <d>  Run perft test at depth d (move generation validation)
   --help       Show usage
 ```
@@ -47,6 +48,27 @@ maten -v -n 6 "4rr2/1p4bk/2p3pn/B3n2b/P4N1q/1P5P/6PK/1BQ1RR2 b - - 1 31"
 maten --perft 5 "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 ```
 
+### Database Output
+
+When the `-db <file>` option is provided, the solver extracts the solution and all its variations (defender's best moves and all attacking responses) and saves them to the specified SQLite database.
+
+**Schema:**
+
+- **`puzzles` table**:
+  - `id`: Puzzle ID
+  - `fen`: FEN string
+  - `mate_in`: Mate depth found
+
+- **`variations` table**:
+  - `id`: Variation ID
+  - `puzzle_id`: Foreign key to `puzzles.id`
+  - `line_san`: Solution line in SAN (e.g., "1. e4 e5 2. Nf3...")
+
+You can inspect the results using `sqlite3`:
+```bash
+sqlite3 solutions.db "SELECT * FROM variations JOIN puzzles ON variations.puzzle_id = puzzles.id"
+```
+
 ## Architecture
 
 ```
@@ -57,6 +79,7 @@ src/
   movegen.h/.cpp    Direct legal move generation with check/pin awareness
   search.h/.cpp     Alpha-beta solver, transposition table, triangular PV table
   notation.h/.cpp   Standard Algebraic Notation (SAN) output
+  database.h/.cpp   SQLite database integration for storing solutions
   main.cpp          CLI entry point, perft testing
 ```
 
