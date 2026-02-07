@@ -8,12 +8,13 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "C:/Users/dx/src/cc-gui/maten/src/bitboard.cpp" "CMakeFiles/maten.dir/src/bitboard.cpp.obj" "gcc" "CMakeFiles/maten.dir/src/bitboard.cpp.obj.d"
-  "C:/Users/dx/src/cc-gui/maten/src/main.cpp" "CMakeFiles/maten.dir/src/main.cpp.obj" "gcc" "CMakeFiles/maten.dir/src/main.cpp.obj.d"
-  "C:/Users/dx/src/cc-gui/maten/src/movegen.cpp" "CMakeFiles/maten.dir/src/movegen.cpp.obj" "gcc" "CMakeFiles/maten.dir/src/movegen.cpp.obj.d"
-  "C:/Users/dx/src/cc-gui/maten/src/notation.cpp" "CMakeFiles/maten.dir/src/notation.cpp.obj" "gcc" "CMakeFiles/maten.dir/src/notation.cpp.obj.d"
-  "C:/Users/dx/src/cc-gui/maten/src/position.cpp" "CMakeFiles/maten.dir/src/position.cpp.obj" "gcc" "CMakeFiles/maten.dir/src/position.cpp.obj.d"
-  "C:/Users/dx/src/cc-gui/maten/src/search.cpp" "CMakeFiles/maten.dir/src/search.cpp.obj" "gcc" "CMakeFiles/maten.dir/src/search.cpp.obj.d"
+  "/home/dx/src/cc/maten/src/bitboard.cpp" "CMakeFiles/maten.dir/src/bitboard.cpp.o" "gcc" "CMakeFiles/maten.dir/src/bitboard.cpp.o.d"
+  "/home/dx/src/cc/maten/src/database.cpp" "CMakeFiles/maten.dir/src/database.cpp.o" "gcc" "CMakeFiles/maten.dir/src/database.cpp.o.d"
+  "/home/dx/src/cc/maten/src/main.cpp" "CMakeFiles/maten.dir/src/main.cpp.o" "gcc" "CMakeFiles/maten.dir/src/main.cpp.o.d"
+  "/home/dx/src/cc/maten/src/movegen.cpp" "CMakeFiles/maten.dir/src/movegen.cpp.o" "gcc" "CMakeFiles/maten.dir/src/movegen.cpp.o.d"
+  "/home/dx/src/cc/maten/src/notation.cpp" "CMakeFiles/maten.dir/src/notation.cpp.o" "gcc" "CMakeFiles/maten.dir/src/notation.cpp.o.d"
+  "/home/dx/src/cc/maten/src/position.cpp" "CMakeFiles/maten.dir/src/position.cpp.o" "gcc" "CMakeFiles/maten.dir/src/position.cpp.o.d"
+  "/home/dx/src/cc/maten/src/search.cpp" "CMakeFiles/maten.dir/src/search.cpp.o" "gcc" "CMakeFiles/maten.dir/src/search.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

@@ -11,7 +11,11 @@ add_executable(maten
     src/movegen.cpp
     src/search.cpp
     src/notation.cpp
+    src/database.cpp
 )
+
+find_package(SQLite3 REQUIRED)
+target_link_libraries(maten PRIVATE SQLite::SQLite3)
 
 target_include_directories(maten PRIVATE src)
 

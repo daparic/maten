@@ -1,3 +1,3 @@
-C:/Users/dx/src/cc-gui/maten/build/CMakeFiles/maten.dir
-C:/Users/dx/src/cc-gui/maten/build/CMakeFiles/edit_cache.dir
-C:/Users/dx/src/cc-gui/maten/build/CMakeFiles/rebuild_cache.dir
+/home/dx/src/cc/maten/build/CMakeFiles/maten.dir
+/home/dx/src/cc/maten/build/CMakeFiles/edit_cache.dir
+/home/dx/src/cc/maten/build/CMakeFiles/rebuild_cache.dir
